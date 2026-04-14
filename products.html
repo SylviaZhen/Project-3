@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outputs | Emotional Vending Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="frame">
+      <header class="topbar">
+        <div class="brand">Emotional Vending Machine</div>
+        <nav class="nav">
+          <a href="index.html">home</a>
+          <a href="scan.html">scan</a>
+          <a href="products.html">outputs</a>
+          <a href="analysis.html">concept</a>
+        </nav>
+      </header>
+
+      <main class="product-layout">
+        <section class="product-copy">
+          <p class="eyebrow">Step 03 / Available Outputs</p>
+          <h1 class="big-title">Choose your relief.</h1>
+          <p class="body-text">
+            The machine recommends products not by practical need, but by emotional vulnerability.
+            Each selection offers only temporary stabilization.
+          </p>
+        </section>
+
+        <section class="product-stage">
+          <div class="product-board">
+            <div class="product-board-top">
+              <h3>Suggested outputs</h3>
+              <p id="emotionLabel">Mapped from emotion</p>
+            </div>
+
+            <div class="product-grid">
+              <article class="product-card">
+                <div>
+                  <div class="product-card-top">
+                    <h4 class="product-name">Temporary<br>Calm</h4>
+                    <span class="product-tag">Output 01</span>
+                  </div>
+                  <p class="product-desc">
+                    A short-lived soothing state designed to soften anxiety without resolving its source.
+                  </p>
+                  <div class="product-pill">for stress / anxiety</div>
+                </div>
+                <button class="product-btn">Use emotion</button>
+              </article>
+
+              <article class="product-card">
+                <div>
+                  <div class="product-card-top">
+                    <h4 class="product-name">Artificial<br>Validation</h4>
+                    <span class="product-tag">Output 02</span>
+                  </div>
+                  <p class="product-desc">
+                    Simulated recognition that offers the feeling of being seen, approved, and briefly secured.
+                  </p>
+                  <div class="product-pill">for loneliness / insecurity</div>
+                </div>
+                <button class="product-btn">Use emotion</button>
+              </article>
+
+              <article class="product-card">
+                <div>
+                  <div class="product-card-top">
+                    <h4 class="product-name">Distraction<br>Loop</h4>
+                    <span class="product-tag">Output 03</span>
+                  </div>
+                  <p class="product-desc">
+                    An immersive diversion that redirects attention away from emotional discomfort.
+                  </p>
+                  <div class="product-pill">for boredom / overload</div>
+                </div>
+                <button class="product-btn">Use emotion</button>
+              </article>
+
+              <article class="product-card">
+                <div>
+                  <div class="product-card-top">
+                    <h4 class="product-name">Peace<br>Replica</h4>
+                    <span class="product-tag">Output 04</span>
+                  </div>
+                  <p class="product-desc">
+                    A polished imitation of inner peace generated for rapid consumption rather than lasting change.
+                  </p>
+                  <div class="product-pill">for desire / fatigue</div>
+                </div>
+                <button class="product-btn">Use emotion</button>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const savedEmotion = localStorage.getItem("detectedEmotion") || "LONELINESS";
+    document.getElementById("emotionLabel").textContent = `Mapped from ${savedEmotion.toLowerCase()}`;
+  </script>
+</body>
+</html>
